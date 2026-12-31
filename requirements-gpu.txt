@@ -1,0 +1,10 @@
+# Optional Linux/WSL2 NVIDIA GPU environment.
+# TensorFlow's official pip guide recommends the `and-cuda` extra for GPU users.
+tensorflow[and-cuda]>=2.16,<2.19
+keras==3.14.0
+numpy>=1.26,<2.0
+pandas>=2.2,<3.1
+scikit-learn>=1.4,<1.9
+matplotlib>=3.8,<3.11
+seaborn>=0.13,<0.14
+pillow>=10,<13

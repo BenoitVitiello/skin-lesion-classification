@@ -1,0 +1,81 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+kaggle.json
+*.pem
+*.key
+*.crt
+.pypirc
+
+# Local datasets and generated experiment outputs
+data/
+results/
+HAM10000_metadata.csv
+HAM10000_images_part_*/
+HAM10000*.zip
+ISIC_*.jpg
+splits.csv
+run_config.json
+predictions_test.csv
+*_predictions.csv
+error_analysis_test.json
+*_error_analysis.json
+skin_cancer_colab_code.zip
+package_manifest.json
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+
+# Notebook and interactive artifacts
+.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+# Caches
+.cache/
+.keras/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.hypothesis/
+
+# Test and coverage outputs
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+*.py.cover
+
+# Packaging/build outputs
+build/
+dist/
+*.egg-info/
+.eggs/
+MANIFEST
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

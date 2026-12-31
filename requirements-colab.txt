@@ -1,0 +1,10 @@
+# Isolated Linux GPU environment for the Keras 3.14 CNN checkpoint.
+# Install in a venv; do not replace the Colab notebook kernel environment.
+tensorflow[and-cuda]==2.21.0
+keras==3.14.0
+numpy==2.4.4
+pandas==2.3.3
+scikit-learn==1.8.0
+matplotlib==3.10.8
+seaborn==0.13.2
+pillow==12.2.0

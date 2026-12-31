@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ham10000-skin-lesion-classification"
+version = "0.1.0"
+description = "Reproducible multimodal image-classification pipeline for HAM10000"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Benoit Vitiello" }]
+dependencies = [
+  "tensorflow>=2.16,<2.19",
+  # Keras 3.16 fails on model.save() with the NumPy 1.x stack.
+  "keras==3.14.0",
+  "numpy>=1.26,<2.0",
+  "pandas>=2.2,<3.1",
+  "scikit-learn>=1.4,<1.9",
+  "matplotlib>=3.8,<3.11",
+  "seaborn>=0.13,<0.14",
+  "pillow>=10,<13",
+]
+
+[project.optional-dependencies]
+dev = [
+  "ruff>=0.9,<1",
+  "nbformat>=5.10,<6",
+]
+
+[tool.setuptools.packages.find]
+include = ["src*"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+# CLI entry points establish the repository path or a headless plotting backend
+# before imports that depend on them. Keep the exception limited to those files.
+"scripts/audit_data_integrity.py" = ["E402"]
+"scripts/finalize_run.py" = ["E402"]
+"scripts/evaluate_external.py" = ["E402"]
+"src/evaluate.py" = ["E402"]

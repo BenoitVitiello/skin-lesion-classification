@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "n_images": 1494,
+  "n_lesions": 1121,
+  "correct_predictions": {
+    "both": 995,
+    "custom_cnn_only": 106,
+    "efficientnetb0_only": 178,
+    "neither": 215
+  },
+  "output": "validation_adjusted",
+  "exact_recall_classes": [
+    "mel",
+    "bcc",
+    "akiec"
+  ],
+  "bootstrap": {
+    "unit": "lesion_id",
+    "replicates": 2000,
+    "seed": 20260907,
+    "confidence": 0.95,
+    "method": "paired_unstratified_percentile",
+    "estimand": "image_weighted"
+  },
+  "comparison": {
+    "custom_cnn": {
+      "accuracy": {
+        "estimate": 0.7369477911646586,
+        "lower": 0.7088668373170465,
+        "upper": 0.7653310753983588,
+        "valid_replicates": 2000,
+        "total_replicates": 2000
+      },
+      "macro_f1": {
+        "estimate": 0.5567365916992136,
+        "lower": 0.5013242465397483,
+        "upper": 0.6070930751126836,
+        "valid_replicates": 2000,
+        "total_replicates": 2000
+      },
+      "balanced_accuracy": {
+        "estimate": 0.6230151509334173,
+        "lower": 0.5714151766657466,
+        "upper": 0.6796277400434746,
+        "valid_replicates": 2000,
+        "total_replicates": 2000
+      },
+      "malignant_class_recall": {
+        "estimate": 0.7254350133312625,
+        "lower": 0.6482923152960088,
+        "upper": 0.7925759810045766,
+        "valid_replicates": 2000,
+        "total_replicates": 2000
+      }
+    },
+    "efficientnetb0": {
+      "accuracy": {
+        "estimate": 0.785140562248996,
+        "lower": 0.7593567521052308,
+        "upper": 0.8113583395396337,
+        "valid_replicates": 2000,
+        "total_replicates": 2000
+      },
+      "macro_f1": {
+        "estimate": 0.6776070722487132,
+        "lower": 0.6172883542902003,
+        "upper": 0.7234366399621581,
+        "valid_replicates": 2000,
+        "total_replicates": 2000
+      },
+      "balanced_accuracy": {
+        "estimate": 0.7069525784449289,
+        "lower": 0.6503893747462997,
+        "upper": 0.7606941239799833,
+        "valid_replicates": 2000,
+        "total_replicates": 2000
+      },
+      "malignant_class_recall": {
+        "estimate": 0.6658574719784629,
+        "lower": 0.5872340946936312,
+        "upper": 0.7382953881866924,
+        "valid_replicates": 2000,
+        "total_replicates": 2000
+      }
+    },
+    "paired_efficientnetb0_minus_custom_cnn": {
+      "accuracy": {
+        "estimate": 0.048192771084337394,
+        "lower": 0.023048900595510846,
+        "upper": 0.07555173939750197,
+        "valid_replicates": 2000,
+        "total_replicates": 2000
+      },
+      "macro_f1": {
+        "estimate": 0.12087048054949956,
+        "lower": 0.06374672946377329,
+        "upper": 0.1753860629500157,
+        "valid_replicates": 2000,
+        "total_replicates": 2000
+      },
+      "balanced_accuracy": {
+        "estimate": 0.08393742751151156,
+        "lower": 0.025218298107673183,
+        "upper": 0.1432570826244569,
+        "valid_replicates": 2000,
+        "total_replicates": 2000
+      },
+      "malignant_class_recall": {
+        "estimate": -0.05957754135279958,
+        "lower": -0.1307231104836788,
+        "upper": 0.015541141497841911,
+        "valid_replicates": 2000,
+        "total_replicates": 2000
+      }
+    }
+  }
+}
